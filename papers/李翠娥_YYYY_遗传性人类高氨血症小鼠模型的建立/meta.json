@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "9a2bf798-276f-4792-b429-6502b7a7265e",
+  "title": "遗传性人类高氨血症小鼠模型的建立",
+  "authors": [
+    "李翠娥"
+  ],
+  "year": 2018,
+  "venue": "硕士学位论文",
+  "impactFactor": null,
+  "field": "遗传性高血氨",
+  "tags": [],
+  "importance": 5,
+  "progress": 100,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-13T08:58:26.283Z",
+  "updatedAt": "2026-12-13T09:43:06.581Z",
+  "lastOpenedAt": "2026-12-13T09:42:57.740Z",
+  "lastViewedAt": "2026-12-13T09:42:57.740Z",
+  "pinned": false,
+  "noteName": "遗传性人类高氨血症小鼠模型的建立.md",
+  "lastPage": 40,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
