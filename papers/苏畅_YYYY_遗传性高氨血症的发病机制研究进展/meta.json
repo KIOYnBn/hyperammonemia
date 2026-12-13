@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "ceb6da52-860a-484e-8b2c-eae33cf088a8",
+  "title": "遗传性高氨血症的发病机制研究进展",
+  "authors": [
+    "苏畅"
+  ],
+  "year": 2024,
+  "venue": "Chinese Journal of Practial Pediatries",
+  "impactFactor": null,
+  "field": "遗传性高血氨",
+  "tags": [],
+  "importance": 5,
+  "progress": 20,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-13T11:54:37.278Z",
+  "updatedAt": "2026-12-13T12:10:02.265Z",
+  "lastOpenedAt": "2026-12-13T12:09:19.419Z",
+  "lastViewedAt": "2026-12-13T12:09:16.210Z",
+  "pinned": false,
+  "noteName": "遗传性高氨血症的发病机制研究进展.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
