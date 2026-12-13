@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "34a25bc2-f8e8-43f3-b983-1d8c738a74ff",
+  "title": "高鸟氨酸血症-高氨血症-高同型瓜氨酸尿症综合征1例并文献复习",
+  "authors": [
+    "黄晶晶"
+  ],
+  "year": 2023,
+  "venue": "硕士学位论文",
+  "impactFactor": null,
+  "field": "遗传性高血氨",
+  "tags": [],
+  "importance": 5,
+  "progress": 3,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-13T08:17:54.591Z",
+  "updatedAt": "2026-12-13T08:28:13.229Z",
+  "lastOpenedAt": "2026-12-13T08:27:44.726Z",
+  "lastViewedAt": "2026-12-13T08:27:33.732Z",
+  "pinned": false,
+  "noteName": "高鸟氨酸血症-高氨血症-高同型瓜氨酸尿症综合征1例并文献复习.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
