@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "62993559-4ee6-4aef-acfe-fb293c959b99",
+  "title": "遗传代谢病相关高氨血症的药物治疗进展",
+  "authors": [
+    "赵静"
+  ],
+  "year": 2020,
+  "venue": "儿科药学杂志",
+  "impactFactor": null,
+  "field": "遗传性高血氨",
+  "tags": [],
+  "importance": 5,
+  "progress": 25,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-13T12:28:14.926Z",
+  "updatedAt": "2026-12-13T12:39:08.123Z",
+  "lastOpenedAt": "2026-12-13T12:38:40.295Z",
+  "lastViewedAt": "2026-12-13T12:38:37.981Z",
+  "pinned": false,
+  "noteName": "遗传代谢病相关高氨血症的药物治疗进展.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
