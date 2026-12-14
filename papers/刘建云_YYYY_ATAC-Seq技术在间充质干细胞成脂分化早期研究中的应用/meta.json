@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "e786d7c4-b3db-4187-8300-07e839cb1add",
+  "title": "ATAC-Seq技术在间充质干细胞成脂分化早期研究中的应用",
+  "authors": [
+    "刘建云"
+  ],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "ATAC-seq",
+  "tags": [],
+  "importance": 5,
+  "progress": 100,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-14T13:07:42.821Z",
+  "updatedAt": "2026-12-14T13:11:09.855Z",
+  "lastOpenedAt": "2026-12-14T13:11:07.336Z",
+  "lastViewedAt": "2026-12-14T13:07:45.046Z",
+  "pinned": false,
+  "noteName": "ATAC-Seq技术在间充质干细胞成脂分化早期研究中的应用.md",
+  "lastPage": 5,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
