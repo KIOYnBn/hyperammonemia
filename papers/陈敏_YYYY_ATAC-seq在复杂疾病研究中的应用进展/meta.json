@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "738750ae-0ea8-4c23-bb29-74e61d0f64e6",
+  "title": "ATAC-seq在复杂疾病研究中的应用进展",
+  "authors": [
+    "陈敏"
+  ],
+  "year": 2020,
+  "venue": "遗传 Hereditas",
+  "impactFactor": null,
+  "field": "ATAC-seq",
+  "tags": [],
+  "importance": 3,
+  "progress": 14,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-14T12:29:14.173Z",
+  "updatedAt": "2026-12-14T13:02:20.504Z",
+  "lastOpenedAt": "2026-12-14T13:01:54.721Z",
+  "lastViewedAt": "2026-12-14T13:01:53.698Z",
+  "pinned": false,
+  "noteName": "ATAC-seq在复杂疾病研究中的应用进展.md",
+  "lastPage": 0,
+  "annotations": [
+    {
+      "id": "a-mxna3r15-7rplh",
+      "kind": "underline",
+      "page": 3,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.28641509747385335,
+          "y": 0.7533761535372455,
+          "w": 0.2060689448694324,
+          "h": 0.007693607185206841
+        },
+        {
+          "x": 0.09479218860003005,
+          "y": 0.773675219888314,
+          "w": 0.3882512139280172,
+          "h": 0.011585667290664459
+        },
+        {
+          "x": 0.09479218860003005,
+          "y": 0.7929725969693269,
+          "w": 0.10824151890898825,
+          "h": 0.011585667290664459
+        }
+      ],
+      "text": "正常 CD4+ T 细胞中 ETS 、 RUNX 、GATA 和 STAT 的转录因子结合序列的 DNA 通路高度表达",
+      "note": "",
+      "createdAt": "2026-12-14T12:58:40.409Z"
+    },
+    {
+      "id": "a-mxna42kh-9cl54",
+      "kind": "underline",
+      "page": 3,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.2727564441692143,
+          "y": 0.8121673690501032,
+          "w": 0.20992849673388292,
+          "h": 0.011585667290664459
+        },
+        {
+          "x": 0.09479218860003005,
+          "y": 0.8313682224747945,
+          "w": 0.31171803149500754,
+          "h": 0.011585667290664459
+        }
+      ],
+      "text": "在 CTCL 中特异性激活的基 序主要有 CTCF 、Jun-AP1 、NF-kB 和 BAT",
+      "note": "",
+      "createdAt": "2026-12-14T12:58:55.361Z"
+    }
+  ],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
