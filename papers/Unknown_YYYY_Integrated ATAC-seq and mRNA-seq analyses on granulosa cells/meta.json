@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "94c2d30e-32c1-4b2c-a600-669f5dcdae0a",
+  "title": "Integrated ATAC-seq and mRNA-seq analyses on granulosa cells identify key regulators of follicle selection in chickens",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 0,
+  "status": "todo",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-14T13:30:18.065Z",
+  "updatedAt": "2026-12-14T13:30:18.065Z",
+  "lastOpenedAt": null,
+  "lastViewedAt": null,
+  "pinned": false,
+  "noteName": "Integrated ATAC-seq and mRNA-seq analyses on granulosa cells identify key regula.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}

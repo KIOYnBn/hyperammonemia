@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "6a70b022-1d84-4c64-80ad-2d178bbcfaf3",
+  "title": "ATAC-seq技术在人类发育相关研究领域中的应用进展",
+  "authors": [
+    "陈彦名"
+  ],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "ATAC-seq",
+  "tags": [],
+  "importance": 3,
+  "progress": 33,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-14T13:13:46.630Z",
+  "updatedAt": "2026-12-14T13:15:50.318Z",
+  "lastOpenedAt": "2026-12-14T13:15:48.661Z",
+  "lastViewedAt": "2026-12-14T13:15:48.661Z",
+  "pinned": false,
+  "noteName": "ATAC-seq技术在人类发育相关研究领域中的应用进展.md",
+  "lastPage": 1,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}

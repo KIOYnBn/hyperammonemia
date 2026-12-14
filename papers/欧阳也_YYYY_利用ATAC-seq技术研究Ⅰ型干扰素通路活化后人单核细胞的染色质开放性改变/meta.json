@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "4a6d8d38-f3a4-481f-a0d3-1fa63c23d297",
+  "title": "利用ATAC-seq技术研究Ⅰ型干扰素通路活化后人单核细胞的染色质开放性改变",
+  "authors": [
+    "欧阳也"
+  ],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 0,
+  "status": "todo",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-14T13:32:17.343Z",
+  "updatedAt": "2026-12-14T13:32:17.343Z",
+  "lastOpenedAt": null,
+  "lastViewedAt": null,
+  "pinned": false,
+  "noteName": "利用ATAC-seq技术研究Ⅰ型干扰素通路活化后人单核细胞的染色质开放性改变.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}

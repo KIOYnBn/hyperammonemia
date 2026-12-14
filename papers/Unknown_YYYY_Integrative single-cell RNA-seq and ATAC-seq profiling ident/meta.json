@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "e71225fe-cd49-4fe8-9381-95ccaec529ae",
+  "title": "Integrative single-cell RNA-seq and ATAC-seq profiling identifies NTN5LSAMP myoblasts as mediators of impaired embryonic myogenesis ++",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 0,
+  "status": "todo",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-14T13:31:05.409Z",
+  "updatedAt": "2026-12-14T13:31:05.409Z",
+  "lastOpenedAt": null,
+  "lastViewedAt": null,
+  "pinned": false,
+  "noteName": "Integrative single-cell RNA-seq and ATAC-seq profiling identifies NTN5LSAMP myob.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}

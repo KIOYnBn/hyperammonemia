@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "c7993c31-24c0-4f4f-b458-17450732b034",
+  "title": "联合ATAC-seq和RNA-seq探究无机砷诱导小鼠雄性生殖损伤的作用机制",
+  "authors": [
+    "焦佳铭"
+  ],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 0,
+  "status": "todo",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-14T13:29:26.300Z",
+  "updatedAt": "2026-12-14T13:29:26.300Z",
+  "lastOpenedAt": null,
+  "lastViewedAt": null,
+  "pinned": false,
+  "noteName": "联合ATAC-seq和RNA-seq探究无机砷诱导小鼠雄性生殖损伤的作用机制.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
