@@ -9,7 +9,9 @@
 ## 研究问题
 
 ## 方法
-
+1. 差异分析: DESeq2, edgeR
+2. clusterProfiler富集分析
+3. 显著性与之|log2FC| > 1 and FDR<0.05, P<0.05
 ## 关键结论
 
 ## 我的批注

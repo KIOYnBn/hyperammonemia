@@ -5,25 +5,49 @@
   "authors": [
     "黄希雅"
   ],
-  "year": null,
-  "venue": "",
+  "year": 2026,
+  "venue": "中国临床解剖学杂志",
   "impactFactor": null,
-  "field": "",
+  "field": "ATAC-seq",
   "tags": [],
-  "importance": 3,
-  "progress": 0,
-  "status": "todo",
+  "importance": 5,
+  "progress": 9,
+  "status": "done",
   "doi": "",
   "url": "",
   "abstract": "",
   "createdAt": "2026-12-14T13:28:53.295Z",
-  "updatedAt": "2026-12-14T13:28:53.295Z",
-  "lastOpenedAt": null,
-  "lastViewedAt": null,
+  "updatedAt": "2026-12-14T15:34:26.960Z",
+  "lastOpenedAt": "2026-12-14T15:33:55.759Z",
+  "lastViewedAt": "2026-12-14T15:33:51.459Z",
   "pinned": false,
   "noteName": "基于RNA-seq与ATAC-seq联合分析探究紫草素对HTR-8 SVneo细胞血管生成相关表型的影响.md",
   "lastPage": 0,
-  "annotations": [],
+  "annotations": [
+    {
+      "id": "a-mxnfd68x-s4lyn",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.36394217312344346,
+          "y": 0.26256365130025555,
+          "w": 0.378034962506279,
+          "h": 0.010339024157835053
+        },
+        {
+          "x": 0.06749509978753088,
+          "y": 0.27716123614779636,
+          "w": 0.4816534342011337,
+          "h": 0.010339024157835053
+        }
+      ],
+      "text": "分别进行 RNA 测序和染色质可及性测序，结合差异表达分 析、差异开放峰分析、motif 及功能富集分析筛选血管生成相关候选分子",
+      "note": "",
+      "createdAt": "2026-12-14T15:25:58.113Z"
+    }
+  ],
   "annotationStyleVersion": 2,
   "styles": {
     "highlight": {

@@ -5,25 +5,66 @@
   "authors": [
     "楚洪恩"
   ],
-  "year": null,
-  "venue": "",
+  "year": 2026,
+  "venue": "中国农业科学",
   "impactFactor": null,
-  "field": "",
+  "field": "ATAC-seq",
   "tags": [],
-  "importance": 3,
-  "progress": 0,
-  "status": "todo",
+  "importance": 5,
+  "progress": 8,
+  "status": "done",
   "doi": "",
   "url": "",
   "abstract": "",
   "createdAt": "2026-12-14T13:32:45.528Z",
-  "updatedAt": "2026-12-14T13:32:45.528Z",
-  "lastOpenedAt": null,
-  "lastViewedAt": null,
+  "updatedAt": "2026-12-14T15:20:15.672Z",
+  "lastOpenedAt": "2026-12-14T15:19:49.907Z",
+  "lastViewedAt": "2026-12-14T15:19:49.907Z",
   "pinned": false,
   "noteName": "基于ATAC-seq筛选调控肉牛肌肉发育的关键转录因子.md",
   "lastPage": 0,
-  "annotations": [],
+  "annotations": [
+    {
+      "id": "a-mxnf1x1o-gg92u",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.0952958079270885,
+          "y": 0.37845483015661563,
+          "w": 0.817550785314547,
+          "h": 0.011138406824894254
+        },
+        {
+          "x": 0.0952958079270885,
+          "y": 0.39493617038516543,
+          "w": 0.07360855920533654,
+          "h": 0.016091615137310722
+        }
+      ],
+      "text": "ATAC-seq 测序，通过识别染色质开放区（peak），进行组间差异 peak 分析、GO/KEGG 功能富集分析、转录因子结合位点（motif） 富集分析；",
+      "note": "",
+      "createdAt": "2026-12-14T15:17:12.972Z"
+    },
+    {
+      "id": "a-mxnf24po-rvw4k",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.586497768217523,
+          "y": 0.39493617038516543,
+          "w": 0.08992420239662635,
+          "h": 0.016091615137310722
+        }
+      ],
+      "text": "GTRD 数据库",
+      "note": "",
+      "createdAt": "2026-12-14T15:17:22.908Z"
+    }
+  ],
   "annotationStyleVersion": 2,
   "styles": {
     "highlight": {
